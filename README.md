@@ -1,4 +1,5 @@
 # GFileMux
+<img width="1672" height="941" alt="GFileMux" src="https://github.com/user-attachments/assets/e110c752-5176-4583-93f3-b275c7a102e9" />
 
 [![Go Version](https://img.shields.io/badge/go-%3E%3D1.23-blue)](https://golang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
